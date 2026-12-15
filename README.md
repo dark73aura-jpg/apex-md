@@ -289,7 +289,7 @@ All 200+ commands. Every category gets equal space.
 | `.unban @user` | Unban |
 | `.mode [public/private]` | Switch mode |
 | `.setprefix [char]` | Change prefix |
-| `.send [jid] [msg]` | Send to any chat ID |
+| `.send [jid] [msg]` | Send to any chat ID  |
 | `.restart` | Restart bot |
 | `.install [url]` | Install plugin from URL (no restart needed) |
 | `.uninstall [name]` | Remove installed plugin |
